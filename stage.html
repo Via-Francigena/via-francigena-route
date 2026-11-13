@@ -37,9 +37,6 @@ stageSheetStyle.textContent = `
   .details { line-height: 1.7; color: #2b3741; white-space: pre-line; }
   .details ul { margin: 0; padding-left: 1.2rem; }
   .details.placeholder { color: #6d7b82; }
-  .map-image-box { margin-top: 24px; border: 1px solid #d8d0c3; border-radius: 18px; padding: 16px; background: #fffdf9; box-shadow: 0 8px 25px rgba(0,0,0,0.05); }
-  .map-image-box figcaption { margin-bottom: 12px; font-size: 0.76rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: #536069; }
-  .map-image-box img { display: block; width: 100%; height: auto; border: 1px solid #d8d0c3; border-radius: 12px; }
   .sheet-warning { margin-top: 14px; padding: 12px 14px; border-left: 4px solid #c77f00; background: #fff5dc; color: #5a3d00; border-radius: 8px; }
   .stage-nav { display: flex; justify-content: space-between; gap: 12px; margin: 18px 0; }
   .stage-nav-btn { flex: 1; display: inline-block; text-align: center; padding: 12px 18px; border-radius: 999px; border: 2px solid #203e49; background: #203e49; color: #fff; font-weight: 700; text-decoration: none; transition: transform .15s ease, box-shadow .15s ease; }
@@ -52,31 +49,6 @@ document.head.appendChild(stageSheetStyle);
 function escapeHtml(text) {
   return String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 }
-
-const stageImageFiles = {
-  'A': '01Aigle StMaurice map.png',
-  '1': '01Aigle StMaurice map.png',
-  '2': '02 StMaurice Martigny Map.png',
-  '3': '03 martigny orsieres map.png',
-  '4': '04 orsieres bourg saint piere map.png',
-  '5': '05 Bourgsaintpierre col du saint bernard map.png',
-  '6': '06 ColDuStBernard to Echevennoz map.png',
-  '7': '07Echevennoz Aosta Map.png',
-  '8': '08Aosta Chatillon map.png',
-  '9': '09 Chatillon Verres map.png',
-  '10': '10 Verres PontStMart Map.png',
-  '11': '11 PontStMart Ivrea Map.png',
-  '12': '12 Ivrea Viverone map.png',
-  '13': '13 Viverone Santhia Map.png',
-  '14': '14 Santhia Vercelli Map.png',
-  '15': '15 Vercelli Robbio Map.png',
-  '16': '16 Robbio Mortara Map.png',
-  '17': '17 Mortara Garlasco Map.png',
-  '18': '18 Garlasco Pavia Mapq.png',
-  '39': '39 Siena Pontedearbia map.png',
-  '40': '40 PonteDA SanQuirico Ele.png',
-  '41': '41 SanQuirico Radicofani Map.png'
-};
 
 function formatAccommodation(stage) {
   const items = (stage.accommodation || []).filter(Boolean);
@@ -190,16 +162,6 @@ fetch('data/stages.json').then(r => r.json()).then(stages => {
     }
   }
 
-  const fileName = stageImageFiles[String(stage.id)];
-  if (fileName) {
-    const figure = document.createElement('figure');
-    figure.className = 'map-image-box';
-    figure.innerHTML = `
-      <figcaption>Detailed route map</figcaption>
-      <img src="${fileName}" alt="Detailed route map for ${stage.title}" />
-    `;
-    detail.appendChild(figure);
-  }
 }).catch(error => console.error('Error loading stage data:', error));
 </script>
 </body>

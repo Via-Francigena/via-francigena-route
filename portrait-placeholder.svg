@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="520" viewBox="0 0 420 520" role="img" aria-labelledby="title description">
+  <title id="title">Portrait placeholder</title>
+  <desc id="description">A simple illustrated silhouette, ready to be replaced with a portrait.</desc>
+  <rect width="420" height="520" rx="24" fill="#eee7d9"/>
+  <circle cx="210" cy="170" r="82" fill="#c9a24b"/>
+  <path d="M66 480c8-112 65-176 144-176s136 64 144 176" fill="#203e49"/>
+  <path d="M164 289h92l-46 65z" fill="#fffdf9"/>
+  <text x="210" y="505" text-anchor="middle" fill="#536069" font-family="Arial,sans-serif" font-size="16" letter-spacing="2">PORTRAIT PLACEHOLDER</text>
+</svg>

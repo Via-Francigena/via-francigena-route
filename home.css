@@ -7,6 +7,11 @@
 .home-content{padding:56px 0 24px}
 .home-card{max-width:820px;margin:0 auto;background:#fffdf9;border:1px solid #e3dccd;border-radius:20px;padding:clamp(24px,5vw,52px);box-shadow:0 10px 30px rgba(32,62,73,.08)}
 .home-card p{font-size:1.1rem;line-height:1.8;color:#2b3741;margin:0 0 1.3em}
+.priest-word h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:clamp(1.7rem,4vw,2.2rem);color:#203e49;margin:0 0 24px}
+.priest-word::after{content:"";display:block;clear:both}
+.priest-portrait{float:left;width:min(210px,38%);margin:0 28px 20px 0}
+.priest-portrait img{display:block;width:100%;height:auto;border:1px solid #d8d0c3;border-radius:14px}
+.priest-word em{font-family:Georgia,'Times New Roman',serif}
 .home-card strong{color:#203e49}
 .home-donate{margin:8px 0 0;padding:20px 24px;border-left:4px solid #c9a24b;background:#f7f1e1;border-radius:10px}
 .home-donate p{margin:0;font-size:1.05rem}
@@ -16,4 +21,4 @@
 .home-btn.secondary{background:transparent;color:#203e49}
 .home-btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(32,62,73,.18)}
 .home-sep{display:none}
-@media(max-width:600px){.home-hero{padding:64px 0 60px}.home-btn{width:100%;text-align:center}}
+@media(max-width:600px){.home-hero{padding:64px 0 60px}.home-btn{width:100%;text-align:center}.priest-portrait{width:36%;margin-right:18px}}

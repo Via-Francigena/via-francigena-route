@@ -59,6 +59,7 @@ function formatAccommodation(stage) {
       ['Accommodation', item.address],
       ['Contact', item.contact],
       ['Cost', item.cost],
+      ['Notes', item.notes],
       ['Capacity', item.capacity]
     ].filter(([, value]) => value);
     return `<li>${fields.map(([label, value]) => `<strong>${label}:</strong> ${escapeHtml(value)}`).join('<br>')}</li>`;

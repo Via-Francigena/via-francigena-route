@@ -17,22 +17,22 @@
     "descent": 0.0,
     "accommodation": [
       {
-        "address": "Auberge de Jeunesse Montreux,Pass. de l'Auberge 8, 1820 Montreux, Switzerland; 18 min train (R2) to Aigle from Territet",
+        "address": "Auberge de Jeunesse Montreux, Pass. de l'Auberge 8, 1820 Montreux",
         "contact": "https://www.youthhostel.ch/fr/auberges/auberge-de-jeunesse-montreux",
         "cost": "-from 50 CHF PPPN",
-        "capacity": "High"
+        "notes": "18 min train (R2) to Aigle from Territet, plenty of capacity"
       },
       {
-        "address": "Hotel Du Nord; R. Colomb 2-4, 1860 Aigle, Switzerland",
-        "contact": "",
-        "cost": "100 CHF",
-        "capacity": "High"
+        "address": "Hotel Du Nord; R. Colomb 2-4, 1860 Aigle",
+        "contact": "https://hoteldunord.ch/fr/  +41 24 468 10 55",
+        "cost": "from 140 CHF",
+        "notes": "High"
       },
       {
         "address": "Camping de la piscine, Av. des Glariers 1",
         "contact": "contact@campingdelapiscine.ch  +41 (0)24 466 26 60 https://www.campingdelapiscine.ch/",
         "cost": "~40CHF dependent on sharing",
-        "capacity": ""
+        "notes": ""
       }
     ],
     "transport": "Aigle is approx. 2h from Geneva International Airport by public transport - many options available",
@@ -56,16 +56,16 @@
     "descent": 480.0,
     "accommodation": [
       {
-        "address": "Abbaye de Saint-Maurice; Porter’s Lodge (Reception), Avenue d’Agaune 15, 1890 Saint-Maurice;",
+        "address": "Abbaye de Saint-Maurice, Porter’s Lodge (Reception), Avenue d’Agaune 15, 1890 Saint-Maurice",
         "contact": "Phone: +41 244860404; Email: abbaye@stmaurice.ch https://www.abbaye-stmaurice.ch/fr/pelerinage/accueil-pelerins--via-francigena--groupe/",
         "cost": "35 CHF PPPN",
-        "capacity": ""
+        "notes": ""
       },
       {
-        "address": "Hôtellerie Franciscaine; Rue Antoine-de-Quartéry 1, 1890, St-Maurice, Switzerland",
+        "address": "Hôtellerie Franciscaine; Rue Antoine-de-Quartéry 1, 1890, St-Maurice",
         "contact": "Phone: +41 244861111; Email: info@hotellerie-franciscaine.ch;",
-        "cost": ";  From 75 CHF PPPN",
-        "capacity": "High"
+        "cost": "From 75 CHF PPPN",
+        "notes": "High"
       }
     ],
     "transport": "Approx. 2h from Geneva International Airport by public transport - many options available",
@@ -89,28 +89,28 @@
     "descent": 240.0,
     "accommodation": [
       {
-        "address": "Gîte Accueil pèlerins Prieuré; 5 rue de l’Hôtel-de-Ville;;",
-        "contact": "secretariat@paroissemartigny.ch – no reservations – 1st come from 14:00 onwards –",
+        "address": "Gîte Accueil pèlerins Prieuré; 5 rue de l’Hôtel-de-Ville",
+        "contact": "secretariat@paroissemartigny.ch www.paroissemartigny.ch Phone: 027-722 22 82",
         "cost": "20 CHF PPPN - free breakfast with the community",
-        "capacity": "5 beds only"
+        "notes": "5 beds only  – no reservations – 1st come from 14:00 onwards"
       },
       {
-        "address": "Auberge de Jeunesse Martigny, Rue du Bourg 35, 1920 Martigny,",
+        "address": "Auberge de Jeunesse Martigny, Rue du Bourg 35, 1920 Martigny",
         "contact": "https://www.youthhostel.ch/fr/auberges/auberge-de-jeunesse-martigny",
         "cost": "46CHF PPPN (bed in large mixed dorm)",
-        "capacity": "High"
+        "notes": "High"
       },
       {
-        "address": "Hotel de la post, Rue de la Poste 8, 1920 Martigny, Switzerland - c. 35CHF PPPN, - 19 chambres twins (avec 2 lits séparés)- 12 chambres simples- 6 chambres doubles (avec un grand lit)- 2 chambres triples",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Hotel de la post, Rue de la Poste 8, 1920 Martigny",
+        "contact": "https://www.hoteldelapostemartigny.ch/  phone: 41 27 588 02 35",
+        "cost": "From 35CHF PPPN",
+        "notes": "19 chambres twins - 12 chambres simples - 6 chambres doubles"
       },
       {
-        "address": "Hotel Du Stand, Av. du Grand-Saint-Bernard 41, 1920 Martigny, Switzerland - c.40CHF PPPN – checking availability",
+        "address": "Hotel Du Stand, Av. du Grand-Saint-Bernard 41, 1920 Martigny",
         "contact": "",
-        "cost": "",
-        "capacity": ""
+        "cost": "From 40CHF PPPN",
+        "notes": ""
       }
     ],
     "transport": "Approx. 2.5h from Geneva International Airport by Train",
@@ -134,16 +134,16 @@
     "descent": 520.0,
     "accommodation": [
       {
-        "address": "Gîte Accueil St-Bernard, Place de l'Eglise 1, 1937, Orsières, Switzerland -  10 places total – 15 CHF PPPN, https://www.saint-bernard.ch/fr/sejourner/nos-hebergements/gite-accueil-st-bernard-5878",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Gîte Accueil St-Bernard, Place de l'Eglise 1, 1937, Orsières",
+        "contact": "https://www.saint-bernard.ch/fr/sejourner/nos-hebergements/gite-accueil-st-bernard-5878",
+        "cost": "15 CHF PPPN",
+        "notes": "10 places total"
       },
       {
-        "address": "Hôtel Terminus, Route de la Gare 25, CH – 1937 Orsières, +41 27 552 11 00, Nous avons 16 places en dortoirs et beaucoup de chambres si jamais. Les places en dortoir sont à 58 CHF/pers. avec le petit-déjeuner inclus.",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Hôtel Terminus, Route de la Gare 25, 1937 Orsières",
+        "contact": "Phone: +41 27 552 11 00 https://terminus-orsieres.ch/",
+        "cost": "58 CHF dormitory bed - includes breakfast",
+        "notes": "16 dormitory beds, more rooms available at higher price"
       }
     ],
     "transport": "Approx. 2-3h Approx. 2.5h from Geneva International Airport by Train - may need to change at Martigny and/or Sembrancher",
@@ -167,16 +167,16 @@
     "descent": 180.0,
     "accommodation": [
       {
-        "address": "Gîte Maison Saint-Pierre, Rue de l'église 12, 1946, Bourg-St-Pierre, Switzerland - 20 beds - 30CHF PPPN, https://maisonstpierre.ch/",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Gîte Maison Saint-Pierre, Rue de l'église 12, 1946, Bourg-St-Pierre",
+        "contact": "https://maisonstpierre.ch/",
+        "cost": "30 CHF PPPN",
+        "notes": "20 beds"
       },
       {
-        "address": "Hotel du Cret, Rte du Grand-Saint-Bernard 33, 1946 Bourg-Saint-Pierre - 27CHF PPPN in dorm. private romms available",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Hotel du Cret, Rte du Grand-Saint-Bernard 33, 1946 Bourg-Saint-Pierre",
+        "contact": "https://hotel-du-cret.ch/l-hotel",
+        "cost": "27CHF PPPN in dorm - private rooms available",
+        "notes": ""
       }
     ],
     "transport": "Get to Orsieres - then #210 bus Bourg St. Pierre",
@@ -200,10 +200,10 @@
     "descent": 220.0,
     "accommodation": [
       {
-        "address": "Auberge de l'Hospice, Col du Grand Saint-Bernard, 1946 Bourg-Saint-Pierre, Switzerland, http://www.aubergehospice.ch/ - CHF 58.83 with dinner and breakfast, CHF 42.54 with just breakfast",
-        "contact": "",
-        "cost": "",
-        "capacity": ""
+        "address": "Auberge de l'Hospice, Col du Grand Saint-Bernard, 1946 Bourg-Saint-Pierre",
+        "contact": "http://www.aubergehospice.ch/",
+        "cost": "58.83 CHF  with dinner and breakfast, 42.54 CHF with breakfast only",
+        "notes": "Plenty of capacity"
       }
     ],
     "transport": "Nope",
@@ -225,7 +225,14 @@
     "difficulty": "Demanding",
     "ascent": 60.0,
     "descent": 1300.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello Dortoir Echevennoz, Frazione Echevennoz 4 , 11014, Etroubles",
+        "contact": "Phone +39 0165 78 225, ruffierdidier@libero.it",
+        "cost": "25 € PPPN +5 € for breakfast",
+        "notes": "18 beds"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -245,7 +252,26 @@
     "difficulty": "Average",
     "ascent": 100.0,
     "descent": 750.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ristoro Foyer, Rue Xavier de Maistre, 36, AO , 11100, Aosta",
+        "contact": "focolare@suoresangiuseppeaosta.it  Phone: +39 3533894829",
+        "cost": "36 € PPPN",
+        "notes": "15 beds"
+      },
+      {
+        "address": "Hotel La Belle Epoque, Rue Claude d'Avise, 18, 11100 Aosta AO",
+        "contact": "http://www.hotelbellepoqueaosta.it/ +390165261196",
+        "cost": "From 60 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "Nabuisson B&B, Via Edouard Aubert, 50 - 11100 Aosta",
+        "contact": "https://www.bedbreakaosta.com/en/ +39 339 609 0332",
+        "cost": "from 75 € PPPN",
+        "notes": ""
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -265,7 +291,26 @@
     "difficulty": "Rest",
     "ascent": 0.0,
     "descent": 0.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ristoro Foyer, Rue Xavier de Maistre, 36, AO , 11100, Aosta",
+        "contact": "focolare@suoresangiuseppeaosta.it  Phone: +39 3533894829",
+        "cost": "36 € PPPN",
+        "notes": "15 beds"
+      },
+      {
+        "address": "Hotel La Belle Epoque, Rue Claude d'Avise, 18, 11100 Aosta AO",
+        "contact": "http://www.hotelbellepoqueaosta.it/ +390165261196",
+        "cost": "From 60 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "Nabuisson B&B, Via Edouard Aubert, 50 - 11100 Aosta",
+        "contact": "https://www.bedbreakaosta.com/en/ +39 339 609 0332",
+        "cost": "from 75 € PPPN",
+        "notes": ""
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -285,7 +330,20 @@
     "difficulty": "Demanding",
     "ascent": 590.0,
     "descent": 660.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Convento dei Francescani Cappuccini, Via Chanoux, 130, 11024, Chatillon, Aosta",
+        "contact": "chatillon@cappuccinipiemonte.com",
+        "cost": "Donation",
+        "notes": "3 beds"
+      },
+      {
+        "address": "Hotel Dufour Chatillon, Via Tollein 16 – 11024 – Chatillon",
+        "contact": "Phone +39 0166 61467 | +39 340 8262390 | dufourtaxi@virgilio.it  https://www.hoteldufourchatillon.it/",
+        "cost": "20 - 40 € PPPN",
+        "notes": ""
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -305,7 +363,14 @@
     "difficulty": "Demanding",
     "ascent": 570.0,
     "descent": 740.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Collegiata di Saint Gilles & Casa del Pellegrino S.Agostino, Vicolo S. Egidio, 13/14, 11029, Verrès",
+        "contact": "francigenaverres@gmail.com , +39 0125929093",
+        "cost": "Donation",
+        "notes": "10 beds - Dorms"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -325,7 +390,14 @@
     "difficulty": "Easy",
     "ascent": 180.0,
     "descent": 150.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello Saint Martin, Via Schigliatta, 8, 11026 Pont-Saint-Martin AO",
+        "contact": "Phone: +393472232039, info@comune.pontsaintmartin.ao.it",
+        "cost": "20 € PPPN",
+        "notes": "58 Beds"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -345,7 +417,14 @@
     "difficulty": "Average",
     "ascent": 350.0,
     "descent": 450.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello del Canoa, Via Dora Baltea, 1d, 10015 Ivrea TO",
+        "contact": "https://www.ostelloivrea.it/contatti/?lang=en, info@ostelloivrea.it, +39 371 578 0055",
+        "cost": "25 € PPPN",
+        "notes": ""
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -365,7 +444,32 @@
     "difficulty": "Easy",
     "ascent": 150.0,
     "descent": 125.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "AL30 Studios, Via Roma, 30 - Viverone",
+        "contact": "https://www.al30studios.it/it/",
+        "cost": "from 65 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "B&B Bouganville, Via al Castello, 2 , 13886 , Viverone",
+        "contact": "paolobobba67@gmail.com,",
+        "cost": "from ~ 80 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "B&B Lagorà, Viale Lun La 12, 13886, Viverone",
+        "contact": "http://www.lagoraviverone.it/, info@laraviverone.it, +393756548580",
+        "cost": "from ~ 90 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "La Casa del Movimento Lento, Via al Castello 8, 13883, Roppolo",
+        "contact": "http://www.casadelmovimentolento.it/ +390161987866",
+        "cost": "25-66 € PPPN",
+        "notes": "Roppolo is a further 1 mile walk from the centre of Viverone"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -385,7 +489,32 @@
     "difficulty": "Rest",
     "ascent": 0.0,
     "descent": 0.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "AL30 Studios, Via Roma, 30 - Viverone",
+        "contact": "https://www.al30studios.it/it/",
+        "cost": "from 65 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "B&B Bouganville, Via al Castello, 2 , 13886 , Viverone",
+        "contact": "paolobobba67@gmail.com,",
+        "cost": "from ~ 80 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "B&B Lagorà, Viale Lun La 12, 13886, Viverone",
+        "contact": "http://www.lagoraviverone.it/, info@laraviverone.it, +393756548580",
+        "cost": "from ~ 90 € PPPN",
+        "notes": ""
+      },
+      {
+        "address": "La Casa del Movimento Lento, Via al Castello 8, 13883, Roppolo",
+        "contact": "http://www.casadelmovimentolento.it/ +390161987866",
+        "cost": "25-66 € PPPN",
+        "notes": "Roppolo is a further 1 mile walk from the centre of Viverone"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -405,7 +534,20 @@
     "difficulty": "Easy",
     "ascent": 40.0,
     "descent": 145.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "L’Ostello degli “Amici della Via Francigena di Santhià” 2 Via della Madonnetta",
+        "contact": "https://www.santhiasullaviafrancigena.it/l-ostello/ Phone: 388.6333865,",
+        "cost": "Donation",
+        "notes": "25 Beds. Pilgrims with a credential may request accommodation at the hostel."
+      },
+      {
+        "address": "B&B \"La Sosta\",  Strada Vecchia di Biella 6, 13048 - Santhià",
+        "contact": "Tel. 335 5481452,  Email: gabry.corti@gmail.com, https://www.eng.lasosta.eu/contatti.htm",
+        "cost": "€ 30-40 PPPN",
+        "notes": "10% discount for Pilgrims with credential"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -425,7 +567,20 @@
     "difficulty": "Average",
     "ascent": 10.0,
     "descent": 60.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Hospitale Sancti Eusebi, Vicolo degli Alciati, 4 – Vercelli",
+        "contact": "Tel. 334 2386911, Email: info@amicidellaviafrancigena.vercelli.it",
+        "cost": "Donation",
+        "notes": "16 - 25 beds - sources vary"
+      },
+      {
+        "address": "Appartamento Galileo Ferraris, ia Galileo Ferraris, 71, 13100, Vercelli",
+        "contact": "Tel.+393495864774, Email: info@appartamento-galileo-ferraris.it",
+        "cost": "€ 30-70 PPPN - depending on sharing",
+        "notes": "Appartment for up to 6 persons"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -445,7 +600,20 @@
     "difficulty": "Easy",
     "ascent": 25.0,
     "descent": 35.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello Comunale Robbio, Piazza della Libertà, 2",
+        "contact": "Tel.  +39 348 5538337, +39 339 1265426",
+        "cost": "Donation",
+        "notes": "5 beds in one dorm - call to book"
+      },
+      {
+        "address": "Agriturismo Pescarolo Molino Miradolo, via circonvallazione 7 – Robbio",
+        "contact": "https://www.agriturismopescarolo.it/contatti/ , Tel. +3939222566 – 3355852955",
+        "cost": "Awaiting email response",
+        "notes": "Awaiting email response"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -465,7 +633,20 @@
     "difficulty": "Easy",
     "ascent": 5.0,
     "descent": 15.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Abbazia di S.Albino, Via Sant'Albino 782, 27036, Mortara",
+        "contact": "Tel. +39 0384298609, Email: abbazia.santalbino@gmail.com",
+        "cost": "~ 30 € PPPN",
+        "notes": "8 beds"
+      },
+      {
+        "address": "Albergo San Michele, Corso Garibaldi 20, 27036, Mortara",
+        "contact": "Tel. 3356277593, 038 49 196 00 – 038 42 95 505, ristorantetorino@libero.it",
+        "cost": "€ 40 - 65 PPPN",
+        "notes": "Awaiting email response"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -485,7 +666,20 @@
     "difficulty": "Average",
     "ascent": 5.0,
     "descent": 20.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Casa del Pellegrino, Via SS Trinità n 6, 27026, Garlasco",
+        "contact": "Email: bibliogarlasco@yahoo.it, Tel. +39 0382801009+39 3343435810",
+        "cost": "Donation",
+        "notes": "6 beds"
+      },
+      {
+        "address": "Casa del Pellegrino – Cascina Toledina, 27026 Garlasco",
+        "contact": "Email: garlasco@exodus.it , Tel. +39 320 8135027",
+        "cost": "Donation",
+        "notes": "12 beds"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -505,7 +699,20 @@
     "difficulty": "Average",
     "ascent": 25.0,
     "descent": 55.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello Santa Maria in Betlem, Via Pasino 7, 27100, Pavia",
+        "contact": "Email: info@ostellosantamariainbetlem.com, or ostellosantamariabetlem@gmail.com,  Tel. +39 3313046459",
+        "cost": "awaiting email response",
+        "notes": "21 beds - usually only allow one night - requested exception - awaiting response"
+      },
+      {
+        "address": "Pavia Ostello, Viale Brenta 3, 27100, Pavia",
+        "contact": "Tel.  +39 0382528865 Email: info@paviaostello.it",
+        "cost": "€ 20 PPPN",
+        "notes": "approx. 2 miles off route - served by #3 and #4 busses"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
@@ -525,7 +732,20 @@
     "difficulty": "Rest",
     "ascent": 0.0,
     "descent": 0.0,
-    "accommodation": [],
+    "accommodation": [
+      {
+        "address": "Ostello Santa Maria in Betlem, Via Pasino 7, 27100, Pavia",
+        "contact": "Email: info@ostellosantamariainbetlem.com, or ostellosantamariabetlem@gmail.com,  Tel. +39 3313046459",
+        "cost": "awaiting email response",
+        "notes": "21 beds - usually only allow one night - requested exception - awaiting response"
+      },
+      {
+        "address": "Pavia Ostello, Viale Brenta 3, 27100, Pavia",
+        "contact": "Tel.  +39 0382528865 Email: info@paviaostello.it",
+        "cost": "€ 20 PPPN",
+        "notes": "approx. 2 miles off route - served by #3 and #4 busses"
+      }
+    ],
     "transport": "",
     "notes": ""
   },
